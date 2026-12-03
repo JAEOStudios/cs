@@ -138,12 +138,8 @@ aside {
   box-shadow: var(--shadow);
 }
 
-/* Only the right sidebar needs a fixed width now. The left one is sized
-   by #leftColumn above. */
-
-#rightSidebar {
-  flex: 0 0 210px;
-}
+/* The right sidebar now sits under the left one inside #leftColumn, so
+   it takes that column's width and main gets the rest of the page. */
 
 #topBar {
   padding: 8px 10px;

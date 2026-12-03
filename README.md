@@ -6,7 +6,7 @@ The class site for MYP Digital Design and DP Computer Science, styled to match j
 
 1. Create a repo called `cs` under JAEOStudios and upload everything in this folder, including the empty `.nojekyll` file.
 2. In the repo, go to **Settings → Pages**, choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
-3. For `learn.jaeo.net`, type it under **Custom domain** on that same page, then add a CNAME record in Cloudflare named `learn` pointing to `jaeostudios.github.io` (DNS only, grey cloud). Tick **Enforce HTTPS** once the certificate is ready.
+3. For `cs.jaeo.net`, type it under **Custom domain** on that same page, then add a CNAME record in Cloudflare named `cs` pointing to `jaeostudios.github.io` (DNS only, grey cloud). Tick **Enforce HTTPS** once the certificate is ready.
 
 ## What each file does
 
