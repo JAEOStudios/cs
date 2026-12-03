@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MYP Digital Design</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="icon" href="images/index.gif" type="image/gif">
+</head>
+
+<body>
+  <div id="container">
+
+    <div id="topBar">learn.jaeo.net &middot; Computer Science</div>
+
+    <div id="header"></div>
+
+    <div id="flex">
+
+      <div id="leftColumn">
+
+        <!-- Site navigation. Add class="current" to the tab for this page. -->
+
+        <nav id="navbar">
+          <ul>
+            <li><a class="ico-home" href="index.html">Home</a></li>
+            <li><a class="ico-myp current" href="myp.html">MYP Digital Design</a></li>
+            <li><a class="ico-dp" href="dp.html">DP Computer Science</a></li>
+            <li><a class="ico-resources" href="resources.html">Resources</a></li>
+          </ul>
+        </nav>
+
+        <aside id="leftSidebar">
+          <h2>Folders</h2>
+          <!-- Filled in by js/course.js -->
+          <ul id="jump"></ul>
+
+          <h3>On GitHub</h3>
+          <ul>
+            <li><a href="https://github.com/JAEOStudios/MYP-Digital-Design">View the repo</a></li>
+          </ul>
+        </aside>
+
+      </div>
+
+      <!-- Page content. The data- settings tell js/course.js which repo to
+           read; see the top of that file for what each one does. -->
+
+      <main id="course"
+            data-repo="JAEOStudios/MYP-Digital-Design"
+            data-branch="main"
+            data-group="(?:Unit |ICA |Lab )(\d+)-"
+            data-group-label="Unit $1"
+            data-open="Lessons">
+        <h1>MYP Digital Design</h1>
+        <p>Slides from each class, the activities we do together, and the rubrics and templates for your projects. Lessons are grouped by unit.</p>
+
+        <input id="filter" class="filter" type="search" placeholder="Search files..." aria-label="Search files" hidden>
+        <p id="status" class="status">Loading files from GitHub...</p>
+        <div id="folders"></div>
+      </main>
+
+      <aside id="rightSidebar">
+        <h2>Recently Added</h2>
+        <div class="box">
+          <ul id="commits" class="commits">
+            <li>Loading...</li>
+          </ul>
+        </div>
+
+        <h3>Need help?</h3>
+        <ul>
+          <li><a href="resources.html">Extra resources</a></li>
+        </ul>
+      </aside>
+
+    </div>
+
+    <footer>&copy; 2026 Mikey</footer>
+
+  </div>
+
+  <script src="js/course.js"></script>
+</body>
+
+</html>
